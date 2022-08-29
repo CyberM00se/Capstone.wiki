@@ -15,7 +15,16 @@ The business objectives will be to become an LLC to protect from the liability o
 
 Another business objective will be laying out the business and learning the ins and outs of the business side.
 
-
 ## Topic 2
 
 ### Topic Definition
+
+My second idea is to create a one credit class about measuring risk in cybersecurity. This would be based off of the FAIR method and Doug Hubbards books. 
+
+### Overview
+
+This idea came to me while reading a book on measuring risk in cyber security and my internship this summer. After reading and practicing with this topic most of the summer I thought about creating a curriculum and teaching it at Champlain. FAIR also has a lot of resources for teaching so I thought it would be a fun challenge. 
+
+### Description
+
+This class would cover the topics: Why cyber security needs a better measurement for risk, Introduction to practical quantitative methods for cybersecurity, risk matrices, lie factors, misconceptions, and other obstacles when measuring risk. It would then explore calibrated estimates, reducing uncertainty with Bayesian methods, and developing quantitative models.
