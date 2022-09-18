@@ -3,45 +3,48 @@
 
 ## Technical Specifications 
 
-### Security Assessment
+## Security Assessment
 
-- Penetration Test and Report
+### Penetration Test and Report
 
 The penetration report will provide the client with relevant information on how vulnerable their services may be. This will only be a component of the overall security report. This could be an internal or an external test. As per usual pen-test standards, if no vulnerabilities are found or the scope is too small, extensive documentation of all that is tried will be created in substitute. 
 
 Capstone Deliverables
-	- Procedure & Process Flow
-        - Report Template
 
-- Vulnerability Scan
+- Procedure & Process Flow
+- Report Template
+
+### Vulnerability Scan
 
 A component of the pen-test, but important to evaluating the network and the components on it. The scan can also validate the inventory assessment. The intended solutions to complete this business deliverable are listed below.
 
-	- Nessus / Nmap
+- Nessus / Nmap
+- Report Detailing the flaws and solutions to fix
+- OpenVas
 
-	- Report Detailing the flaws and solutions to fix
-
-	- OpenVas
-
-- Inventory Assessment
+### Inventory Assessment
 
 While an inventory assessment sounds redundant, it is critical to determine the entire scope of an environment, the locations more at risk, and to audit essential services.
 
 Capstone Deliverable:
 
-	- Procedure & Process Flow
+- Procedure & Process Flow
 
-- Framework Compliance?
+### Framework Compliance?
 
-- Cyber Policy Construction
+It would be nice to use different security frameworks to reinforce the assessments being conducted, but this might make the scope to big.
 
-	- Device Encryption Standard
+### Cyber Policy Construction
 
-	- Password Compliance Standard
+A business's cyber security policies give employees guidelines to follow when it comes to com
 
-	- AUP - Acceptable Use Policy
+- Device Encryption Standard
 
-		- Standard On Boarding
+- Password Compliance Standard
+
+- AUP - Acceptable Use Policy
+
+	- Standard On Boarding
 
 	- Disaster Recovery Plan
 
