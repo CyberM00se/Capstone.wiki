@@ -7,9 +7,15 @@
 
 - Penetration Test and Report
 
+The penetration report will provide the client with relevant information on how vulnerable their services may be. This will only be a component of the overall security report. This could be an internal or an external test. As per usual pen-test standards, if no vulnerabilities are found or the scope is too small, extensive documentation of all that is tried will be created in substitute. 
+
+Capstone Deliverables
 	- Procedure & Process Flow
+        - Report Template
 
 - Vulnerability Scan
+
+A component of the pen-test, but important to evaluating the network and the components on it. The scan can also validate the inventory assessment. The intended solutions to complete this business deliverable are listed below.
 
 	- Nessus / Nmap
 
@@ -18,6 +24,10 @@
 	- OpenVas
 
 - Inventory Assessment
+
+While an inventory assessment sounds redundant, it is critical to determine the entire scope of an environment, the locations more at risk, and to audit essential services.
+
+Capstone Deliverable:
 
 	- Procedure & Process Flow
 
