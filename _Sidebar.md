@@ -5,7 +5,12 @@
 - [Mind Map](https://github.com/CyberM00se/Capstone/wiki/Mind-Map)
 - [Mind Map Notes](https://github.com/CyberM00se/Capstone/wiki/Mind-Map-Notes)
 
+## Design Project 1
+
+-[Overview](https://github.com/CyberM00se/Capstone/wiki/Design-Project-1-Wiki)
+
 ## Resources
 
 - [References]()
 - [[]]
+
