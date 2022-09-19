@@ -7,7 +7,7 @@
 
 ## Design Project 1
 
--[Overview](https://github.com/CyberM00se/Capstone/wiki/Design-Project-1-Wiki)
+- [Overview](https://github.com/CyberM00se/Capstone/wiki/Design-Project-1-Wiki)
 
 ## Resources
 
