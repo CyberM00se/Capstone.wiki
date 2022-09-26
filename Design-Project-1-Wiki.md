@@ -3,15 +3,18 @@ This design project will incorporate the various tasks that need to be developed
 
 # Objectives
 
-- Business Model Canvas
+- Business Model Canvas - Rough business plan concept / white boarding. This will help develop the full content of the business plan and help iterate.
 
-- SWOT Analysis
+- SWOT Analysis - Strength, Weakness, Opportunities, Threats. This shows 
+![image](https://user-images.githubusercontent.com/36571775/192175418-95c1f44d-9739-42fb-8f97-ae32ad747c65.png)
 
-- Select Business Name
+- Select Business Name - Simple but arguably the hardest task. 
 
-- Technical Process Flow
+- Technical Process Flow - The process I will follow when in an environment. This will let me know what documents to work on first and start ,making templates. 
 
-- Meet with VtSBDC
+- Meet with VtSBDC 
+
+These are the requirements I need to complete to meet with VtSBDC
 
     - Projects + Funding
     - Value Proposition
@@ -21,11 +24,11 @@ This design project will incorporate the various tasks that need to be developed
 
 # References
 
-[References]()
+[References](https://github.com/CyberM00se/Capstone/wiki/Reference)
 
 # Github Project Board
 
-[Project Board](https://github.com/CyberM00se/Capstone/wiki/Reference)
+[Project Board](https://github.com/CyberM00se/Capstone/projects/1)
 
 # Milestone Link
 
