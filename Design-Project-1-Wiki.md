@@ -3,8 +3,28 @@ This design project will incorporate the various tasks that need to be developed
 
 # Objectives
 
+- Business Model Canvas
+
+- SWOT Analysis
+
+- Select Business Name
+
+- Technical Process Flow
+
+- Meet with VtSBDC
+
+    - Projects + Funding
+    - Value Proposition
+    - Target Market
+    - Potential Startup Costs
+    - Business Concept 
+
 # References
 
+[References]()
+
 # Github Project Board
+
+[Project Board]()
 
 # Write Ups
