@@ -25,6 +25,8 @@ This design project will incorporate the various tasks that need to be developed
 
 # Github Project Board
 
-[Project Board]()
+[Project Board](https://github.com/CyberM00se/Capstone/wiki/Reference)
 
-# Write Ups
+# Milestone Link
+
+[Design Milestone](https://github.com/CyberM00se/Capstone/milestone/1)
