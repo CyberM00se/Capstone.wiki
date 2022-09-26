@@ -4,6 +4,7 @@ This design project will incorporate the various tasks that need to be developed
 # Objectives
 
 - Business Model Canvas - Rough business plan concept / white boarding. This will help develop the full content of the business plan and help iterate.
+![image](https://user-images.githubusercontent.com/36571775/192175629-2a349177-0e97-4d86-9e80-5c8f92dc6677.png)
 
 - SWOT Analysis - Strength, Weakness, Opportunities, Threats. This shows 
 ![image](https://user-images.githubusercontent.com/36571775/192175418-95c1f44d-9739-42fb-8f97-ae32ad747c65.png)
