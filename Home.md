@@ -1,5 +1,3 @@
-Welcome to the Capstone wiki!
-
 ## Capstone Overview
 
 - [[Home]]
@@ -14,6 +12,5 @@ Welcome to the Capstone wiki!
 ## Resources
 
 - [References]()
-- [[]]
-
-
+- [Business Model Canvas](https://github.com/CyberM00se/Capstone/wiki/Business-Model-Canvas)
+- [Business Comps](https://docs.google.com/document/d/1xycntfGehgOdbdKj8zP4IxEdZzDdZzLnkEsPkGDmn7E/edit?usp=sharing)
