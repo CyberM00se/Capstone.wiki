@@ -12,5 +12,5 @@
 ## Resources
 
 - [References]()
-- [[]]
+- [Business Model Canvas](https://github.com/CyberM00se/Capstone/wiki/Business-Model-Canvas)
 
