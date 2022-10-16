@@ -28,7 +28,9 @@ These are the requirements I need to complete to meet with VtSBDC
 Most of my milestones for this deliverable are documentation so I included the milestone results below
 
 [Financial Planning / Comps](https://docs.google.com/document/d/1xycntfGehgOdbdKj8zP4IxEdZzDdZzLnkEsPkGDmn7E/edit#)
-[Name Planning]()
+
+[Name Planning](https://docs.google.com/document/d/1n_w6zq4-ECIF4RItKXwR4zOx8GjlyhZKd6VvcB8cjPU/edit)
+
 # References
 
 [References](https://github.com/CyberM00se/Capstone/wiki/Reference)
