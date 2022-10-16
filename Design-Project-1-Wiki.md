@@ -23,6 +23,12 @@ These are the requirements I need to complete to meet with VtSBDC
     - Potential Startup Costs
     - Business Concept 
 
+# Documentation
+
+Most of my milestones for this deliverable are documentation so I included the milestone results below
+
+[Financial Planning / Comps](https://docs.google.com/document/d/1xycntfGehgOdbdKj8zP4IxEdZzDdZzLnkEsPkGDmn7E/edit#)
+[Name Planning]()
 # References
 
 [References](https://github.com/CyberM00se/Capstone/wiki/Reference)
