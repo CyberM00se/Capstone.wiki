@@ -9,8 +9,13 @@
 
 - [Overview](https://github.com/CyberM00se/Capstone/wiki/Design-Project-1-Wiki)
 
+## Design Project 2
+
+- [Overview](https://github.com/CyberM00se/Capstone/wiki/Design-Project-2-Wiki)
+
 ## Resources
 
 - [References]()
 - [Business Model Canvas](https://github.com/CyberM00se/Capstone/wiki/Business-Model-Canvas)
 - [Business Comps](https://docs.google.com/document/d/1xycntfGehgOdbdKj8zP4IxEdZzDdZzLnkEsPkGDmn7E/edit?usp=sharing)
+
