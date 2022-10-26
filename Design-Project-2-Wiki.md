@@ -23,9 +23,15 @@ Design project 2 mainly consists of business tasks that need to get done. After 
 
 # Meeting with Instructor
 
-During my Instructor meeting for Design Project 2, we discussed my meeting with VtSBDC, the information they gave me, and new tasks they suggest I do. 
+During my Instructor meeting for Design Project 2, we discussed my meeting with VtSBDC, the information they gave me, and new tasks they suggest I work on. In addition, we discussed utilizing a virtual mailbox for company mail. Lastly, we discussed the next tasks and milestones that I will be working on. All new tasks are listed above and in the milestones.
 
-[Meeting Notes]()
+# Milestone
+
+[Milestone Page Link]()
+
+# Kanban Bored
+
+[Kanban Bored Link](https://github.com/CyberM00se/Capstone/projects/1)
 
 # Demonstration
 
