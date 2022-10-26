@@ -27,7 +27,7 @@ During my Instructor meeting for Design Project 2, we discussed my meeting with 
 
 # Milestone
 
-[Milestone Page Link]()
+[Milestone Page Link](https://github.com/CyberM00se/Capstone/milestone/2)
 
 # Kanban Bored
 
