@@ -5,6 +5,7 @@ Design project 2 mainly consists of business tasks that need to get done. After 
 # Tasks for Project 2
 
 1. Starting Expenses and Operating Expenses
+2. 
 
 # Meeting with Instructor
 
