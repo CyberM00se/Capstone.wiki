@@ -4,10 +4,26 @@ Design project 2 mainly consists of business tasks that need to get done. After 
 
 # Tasks for Project 2
 
-1. Starting Expenses and Operating Expenses
-2. 
+### 1. Starting Expenses and Operating Expenses
+   - This deliverable is a prereq for meeting with the VtSBDC advisors. It will consist of all the startup and operating costs that the business will need to start. This will include program costs, filing costs, and more.
+### 2. Meet with Cyber Security and Marketing Advisors from VtSBDC
+   - This meeting will help me make sure I cover all of my bases when it comes to the cyber portion and anything I could do for marketing.
+### 3. File for LLC
+   - Simple form and payment
+### 4. File for FID/EIN
+   - IRS number
+### 5. Setup Business Bank Account
+   - Creating a Business bank account. Pretty simple
+### 6. Complete QuickBooks Course
+   - This course will help me figure out how to use the software and get ready to use it for business purposes next semester
+### 7. Complete Reading Measuring cyber security book
+   - This book is crucial information that will be helpful for making some forms that need to be created
+### 8. Technical Process flow breakdown
+   - This is the workflow I will follow when working with a client. The goal of this is to plot out the steps and start looking for holes in the plan.
 
 # Meeting with Instructor
+
+During my Instructor meeting for Design Project 2, we discussed my meeting with VtSBDC, the information they gave me, and new tasks they suggest I do. 
 
 [Meeting Notes]()
 
