@@ -9,6 +9,10 @@
 
 - [Overview](https://github.com/CyberM00se/Capstone/wiki/Design-Project-1-Wiki)
 
+## Design Project 2
+
+- [Overview]()
+
 ## Resources
 
 - [References]()
