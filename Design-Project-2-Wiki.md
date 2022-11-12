@@ -4,7 +4,7 @@ Design project 2 mainly consists of business tasks that need to get done. After 
 
 # Tasks for Project 2
 
-### 1. Starting Expenses and Operating Expenses
+Starting Expenses and Operating Expenses
    - This deliverable is a prereq for meeting with the VtSBDC advisors. It will consist of all the startup and operating costs that the business will need to start. This will include program costs, filing costs, and more.
 ### 2. Meet with Cyber Security and Marketing Advisors from VtSBDC
    - This meeting will help me make sure I cover all of my bases when it comes to the cyber portion and anything I could do for marketing.
