@@ -48,3 +48,4 @@ I had a lot of milestones set for design project 2. Almost all of them are highl
 
 # Demonstration
 
+[Video](https://drive.google.com/drive/folders/1hEBeZ9MKncD2ELTD0yDTPpNzO7tKVPUf?usp=share_link)
