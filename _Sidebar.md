@@ -19,3 +19,9 @@
 - [Business Model Canvas](https://github.com/CyberM00se/Capstone/wiki/Business-Model-Canvas)
 - [Business Comps](https://docs.google.com/document/d/1xycntfGehgOdbdKj8zP4IxEdZzDdZzLnkEsPkGDmn7E/edit?usp=sharing)
 
+# Spring 2023
+
+## Preparation
+
+- [Sprints and Dependencies](https://github.com/CyberM00se/Capstone/wiki/Summary-and-Dependencies)
+
