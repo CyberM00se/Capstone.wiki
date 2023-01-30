@@ -5,6 +5,10 @@
 - [Mind Map](https://github.com/CyberM00se/Capstone/wiki/Mind-Map)
 - [Mind Map Notes](https://github.com/CyberM00se/Capstone/wiki/Mind-Map-Notes)
 
+## Weekly Capstone Implementation Reflection
+
+- [Week 02 Reflection](https://github.com/CyberM00se/Capstone/wiki/Week-02-Reflection)
+
 ## Design Project 1
 
 - [Overview](https://github.com/CyberM00se/Capstone/wiki/Design-Project-1-Wiki)
