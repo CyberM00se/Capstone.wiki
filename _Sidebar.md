@@ -9,6 +9,8 @@
 
 - [Week 02 Reflection](https://github.com/CyberM00se/Capstone/wiki/Week-02-Reflection)
 
+- [Week 03 Reflection](https://github.com/CyberM00se/Capstone/wiki/Week-03-Reflection)
+
 ## Design Project 1
 
 - [Overview](https://github.com/CyberM00se/Capstone/wiki/Design-Project-1-Wiki)
