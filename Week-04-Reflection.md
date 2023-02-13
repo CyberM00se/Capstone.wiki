@@ -12,6 +12,8 @@ more time needs to be dedicated to capstone
 
 # Skills Acquired
 
+Adaptation when waiting for others to continue, aka what can I be working on in the meantime.
+
 Time management and Prioritization
 
 Legal writing and budgeting
