@@ -27,3 +27,11 @@ The purpose of this sprint will be to complete the last few business objectives,
 - Obtain CIN / FID number
 
 - Start First draft of SOW
+
+# Project Board
+
+[Sprint 1 Board](https://github.com/CyberM00se/Capstone/projects/3)
+
+# References
+
+[Capstone References](https://github.com/CyberM00se/Capstone/wiki/Reference)
