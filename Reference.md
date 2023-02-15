@@ -1,12 +1,14 @@
 # Works Cited
 
+“Folder - Google Drive.” n.d. Accessed November 12, 2022. https://drive.google.com/drive/u/1/folders/1UC2pEbpd5n0o1cy4WjK4Ht_rwuIffZuE.
 
-| Num | Citation |
-|---|-----------|
-| 1 | Freund, Jack, and Jack Jones. 2015. Measuring and Managing Information Risk - A FAIR Approach. Elsevier Inc.     |
-|   | This book will guide in creating the methods to measure client risk|
-| 2 | Hubbard, Douglas. 2016. How to Measure Anything in Cybersecurity Risk. Wiley.  |
-|   | This book details out a methodology of assigning risk in a cyber security context |
+“How to Write a Statement of Work (with Template) | Zapier.” n.d. Accessed November 12, 2022. https://zapier.com/blog/statement-of-work-template/.
+
+“Know Your Number$.” 2021. Vermont Small Business Development Center (blog). March 19, 2021. https://www.vtsbdc.org/know-your-number/.
+
+“Statement of Work Template.” n.d. ProjectManager. Accessed November 12, 2022. https://www.projectmanager.com/templates/statement-of-work-template.
+
+“Vermont Law and Graduate School | Vermont Law and Graduate School.” n.d. Accessed November 12, 2022. https://www.vermontlaw.edu/.
 
 
 
