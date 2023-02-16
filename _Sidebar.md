@@ -8,6 +8,7 @@
 # Spring 2023
 
 [Sprint 1](https://github.com/CyberM00se/Capstone/wiki/Sprint-1---Home)
+
 [Sprint 2]()
 
 ## Weekly Capstone Implementation Reflection
