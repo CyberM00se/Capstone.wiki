@@ -19,6 +19,18 @@
 
 - [Week 04 Reflection](https://github.com/CyberM00se/Capstone/wiki/Week-04-Reflection)
 
+- [Week 05 Reflection](https://github.com/CyberM00se/Capstone/wiki/Week-05-Reflection)
+
+- [Week 06 Reflection](https://github.com/CyberM00se/Capstone/wiki/Week-06-Reflection)
+
+- [Week 07 Reflection](https://github.com/CyberM00se/Capstone/wiki/Week-07-Reflection)
+
+- [Week 08 Reflection](https://github.com/CyberM00se/Capstone/wiki/Week-08-Reflection)
+
+- [Week 09 Reflection](https://github.com/CyberM00se/Capstone/wiki/Week-09-Reflection)
+
+- [Week 10 Reflection](https://github.com/CyberM00se/Capstone/wiki/Week-10-Reflection)
+
 ## Design Project 1
 
 - [Overview](https://github.com/CyberM00se/Capstone/wiki/Design-Project-1-Wiki)
