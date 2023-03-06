@@ -4,10 +4,23 @@ The big picture purpose of this sprint is to get ahead or back on pace. More spe
 # Objectives
 
 - Create business template document
-- Finish complete first draft of Statement of Work
+![image](https://user-images.githubusercontent.com/36571775/223267224-5e25dccc-40d6-47da-ae1f-68e5ffa35ca4.png)
+
+- Finish complete first Section of Statement of Work
+
+![image](https://user-images.githubusercontent.com/36571775/223267549-3b5303b7-95b9-48aa-8c8a-bde1020ef4ae.png)
+
 - Create Inventory Check Document
+
+![image](https://user-images.githubusercontent.com/36571775/223274996-f8599023-a464-4742-a49b-ea5a798ee01f.png)
+
 - Meet with Pat in person
-- Create Waiver Draft
+
+Completed
+
+- Create Business Waiver Outline
+
+
 
 # Tasks Assignments
 
