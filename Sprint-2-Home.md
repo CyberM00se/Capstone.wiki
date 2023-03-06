@@ -20,20 +20,20 @@ Completed
 
 - Create Business Waiver Outline
 
-
+![image](https://user-images.githubusercontent.com/36571775/223277934-f252b182-9370-42e1-9df7-64b99199904a.png)
 
 # Tasks Assignments
 
-- Create Temporary logo for business document templates
-- Select Business color palate
-- Plan out all the documents that will need a template
-- Create SOW Outline
-- Fill out SOW Sections 1-3
-- Fill out SOW Sections 4-7
-- Have documents peer reviewed by classmates
-- Create outline for inventory check document
-- Take meeting notes during meeting with Pat and ask questions about how funding works
-- Find waiver template and create outline
+- Create Temporary logo for business document templates (Completed)
+- Select Business color palate (Completed)
+- Plan out all the documents that will need a template (Completed)
+- Create SOW Outline (Completed)
+- Fill out SOW Sections 1-3 (Completed)
+- Fill out SOW Sections 4-7 (Still Working)
+- Have documents peer reviewed by classmates (Completed)
+- Create outline for inventory check document (Completed)
+- Take meeting notes during meeting with Pat and ask questions about how funding works (Completed)
+- Find waiver template and create outline (Completed)
 
 # Project Board
 
