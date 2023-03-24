@@ -9,9 +9,9 @@
 
 [Sprint 1](https://github.com/CyberM00se/Capstone/wiki/Sprint-1---Home)
 
-[Sprint 2](https://github.com/CyberM00se/Capstone/wiki/Sprint-2---Home)
+[Sprint 2](https://github.com/CyberM00se/Capstone/wiki/Sprint-2-Home)
 
-[Sprint 3](https://github.com/CyberM00se/Capstone/wiki/Sprint-3---Home)
+[Sprint 3](https://github.com/CyberM00se/Capstone/wiki/Sprint-3-Home)
 
 ## Weekly Capstone Implementation Reflection
 
