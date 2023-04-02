@@ -24,5 +24,3 @@ The purpose of this sprint will be to complete the last few business objectives,
 # References
 
 [Capstone References](https://github.com/CyberM00se/Capstone/wiki/Reference)
-
-# Spring Documentation
