@@ -11,11 +11,11 @@ The purpose of this sprint will be to complete the last few business objectives,
 
 # Tasks Assignments
 
-- Submit LLC Filing Paperwork
-- Create NDA
-- Finish Assessment automation and process flow
-- Finish other documents
-- Get remote access hardware
+- Submit LLC Filing Paperwork (Waiting)
+- Create NDA (Finished, Needs review)
+- Finish Assessment automation and process flow (ongoing)
+- Finish other documents (ongoing)
+- Get remote access hardware (ongoing)
 
 # Project Board
 
