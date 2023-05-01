@@ -4,30 +4,30 @@ This deliverable will consist of major progress on one of the last sprints of ca
 
 # Objectives
 
-- Finish creating the business
-- Finish Documents
-- Start automating the assessments
-- Meet with VtSBDC
+- Finish creating the business (Completed)
+- Finish Documents (Completed)
+- Start automating the assessments (Indefinite In Progress)
+- Meet with VtSBDC (Still working with)
 
 # Tasks Assignments
 
 ## Todo
 - Finish Assessment automation and process flow (ongoing)
-  - Network Scanning Script
-  - Report Template/Outline
-  - QRA Steps / Outline
-     - Excel Sheet
-     - Calb. Questions
+  - Network Scanning Script (completed)
+  - Report Template/Outline (completed)
+  - QRA Steps / Outline (80% Done)
+     - Excel Sheet (completed)
+     - Calb. Questions (still working, also case by case)
   - Issues found and Policies to Fix
-- Make Pricing Calculator
-- Find a graphics designer
-- Find a business bank
-- Review NDA
+- Make Pricing Calculator (General idea, still iterating)
+- Find a graphics designer ( Completed)
+- Find a business bank (Completed)
+- Review NDA (Completed)
 
 ## Frozen Until Money is Received 
-- Submit LLC Filing Paperwork (Waiting)
-- Get remote access hardware (ongoing)
-- Pay for new logo
+- Submit LLC Filing Paperwork (Completed)
+- Get remote access hardware (Completed)
+- Pay for new logo (waiting)
 
 # Project Board
 
